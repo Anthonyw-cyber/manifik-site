@@ -94,7 +94,8 @@ function App() {
       )}
 
       <footer className="footer">
-        <span>un peu de couleur dans la journée <b>♥</b></span>
+
+        <span>un peu de couleur dans la journée   <b>♥</b></span>
       </footer>
     </main>
   );
