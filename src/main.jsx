@@ -26,10 +26,7 @@ function App() {
     <main className={`page ${revealed ? "is-revealed" : ""}`}>
       <div className="grain" aria-hidden="true" />
       <header className="topbar">
-        <a className="wordmark" href="#accueil" aria-label="Manifik, accueil">
-          <span className="wordmark-icon">m</span>
-          <span>manifik</span>
-        </a>
+
         <span className="top-note">un cadeau à créer soi-même</span>
       </header>
 
@@ -97,7 +94,6 @@ function App() {
       )}
 
       <footer className="footer">
-        <span>MANIFIK · CÉRAMIC CAFÉ CRÈME</span>
         <span>un peu de couleur dans la journée <b>♥</b></span>
       </footer>
     </main>
