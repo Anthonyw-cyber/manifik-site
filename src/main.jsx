@@ -4,7 +4,7 @@ import { ArrowDown, ArrowUpRight, Coffee, Gift, Heart, Sparkles } from "lucide-r
 import "./style.css";
 
 function Confetti() {
-  const pieces = Array.from({ length: 34 }, (_, i) => ({
+  const pieces = Array.from({ length: 204 }, (_, i) => ({
     left: `${(i * 37) % 100}%`,
     delay: `${(i % 9) * 0.11}s`,
     rotate: `${(i * 47) % 360}deg`,
